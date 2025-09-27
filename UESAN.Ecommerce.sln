@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UESAN.Ecommerce.Api", "UESAN.Ecommerce.Api\UESAN.Ecommerce.Api.csproj", "{8A276CE0-B483-4795-9C70-59636F097729}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UESAN.Ecommerce.CORE", "UESAN.Ecommerce.CORE\UESAN.Ecommerce.CORE.csproj", "{0B07FDFB-A4E1-488B-884D-776C9056460C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A276CE0-B483-4795-9C70-59636F097729}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A276CE0-B483-4795-9C70-59636F097729}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A276CE0-B483-4795-9C70-59636F097729}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A276CE0-B483-4795-9C70-59636F097729}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B07FDFB-A4E1-488B-884D-776C9056460C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B07FDFB-A4E1-488B-884D-776C9056460C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B07FDFB-A4E1-488B-884D-776C9056460C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B07FDFB-A4E1-488B-884D-776C9056460C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CDDAB0BB-D4AE-46C6-B2F0-8EF54B760E64}
+	EndGlobalSection
+EndGlobal

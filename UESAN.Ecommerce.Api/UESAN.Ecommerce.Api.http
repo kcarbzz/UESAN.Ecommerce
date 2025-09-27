@@ -1,0 +1,6 @@
+@UESAN.Ecommerce.Api_HostAddress = http://localhost:5145
+
+GET {{UESAN.Ecommerce.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
